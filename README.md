@@ -1,7 +1,7 @@
 # Ex04 Simple Calculator - React Project
 ## Date: 07-12-2026
 ## Name : SACHIN S
-## Reg No : 212224040022
+## Reg No : 212224040283
 
 ## AIM
 To develop a Simple Calculator using React.js with a clean, minimalistic, and responsive design, ensuring a smooth user experience across different screen sizes.
